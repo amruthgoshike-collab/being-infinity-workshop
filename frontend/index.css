@@ -1,3 +1,22 @@
+.navbar {
+    background-color: orange;
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+    margin: 5px;
+}
+
+.navbar a:hover {
+    color: white;
+    background-color: brown;
+}
+
 .card {
     border-style: solid;
     border-width: 5px;
